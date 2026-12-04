@@ -2,23 +2,20 @@
 
 This repository distributes public Android APK releases and release metadata; it does not publish the application source. APK downloads are public and can be inspected.
 
-## Current release: 1.17.0 (build 29)
+## Current release: 1.17.1 (build 30)
 
 - App: HVAC Analyzer Mobile (`com.hvacmodbus.app`)
-- APK: [Download hvac-analyzer-mobile.apk](https://github.com/JosueJosende/hvac-analyzer-mobile-releases/releases/download/v1.17.0/hvac-analyzer-mobile.apk)
+- APK: [Download hvac-analyzer-mobile.apk](https://github.com/JosueJosende/hvac-analyzer-mobile-releases/releases/download/v1.17.1/hvac-analyzer-mobile.apk)
 - [All releases](https://github.com/JosueJosende/hvac-analyzer-mobile-releases/releases)
-- Size: 6,187,222 bytes
-- SHA-256: `a2f58a910192922e9d7ad7234a1156e38456b8e3428f01e995562bcf57e28473`
+- Size: 6,196,108 bytes
+- SHA-256: `7dcfeabe0b7e5e4d29a9d35045e9fa0679d3af1fc9251758d3339e5e0d74ef9b`
 - Signing certificate SHA-256: `c1f91c52b1b75bd57fa1d7b2619110f78351a9c51a08a3fd35821eee4e698d8f`
 - Signature: one RSA-4096 signer, APK Signature Scheme v2; non-debuggable
 
-A feature release: the HMI gets a tablet composition with equipment and compressor envelopes, the
-Modbus poll cycle runs as one native batch (3613 ms to 986 ms per cycle on the reference PLC), and the
-app gains a light theme, per-connection envelope editing, tablet layouts for Inicio, Conexiones and
-Ajustes, a consigna arrival estimator, and a fixed orientation per device class.
-
-Existing activated installations remain activated after updating; no fresh code is required.
-Connections, alarms, monitoring, API keys and export formats are unchanged.
+A feature release: cloud exports are queued on the device when the upload cannot complete and are
+sent by hand from Settings, with duplicate warnings and honest status. Automatic upload is disabled in
+this version. Existing installations stay activated; connections, alarms, monitoring and formats are
+unchanged.
 
 ## Activation
 
